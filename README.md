@@ -23,12 +23,12 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
   <tr>
     <td valign="top" width="45%">
-      <img src="./cuadro1.jpg" alt="Noche estrellada - Pixel Art" width="100%" style="border-radius: 6px;" />
+      <img src="./cuadro1.jpg" alt="Noche estrellada - Pixel Art" width="100%" />
     </td>
     <td valign="top" width="55%">
       <h3>Sobre mí</h3>
       <p>Vengo de estudiar Sistemas Microinformáticos y Redes (SMR), pero lo que realmente me gusta es picar código y construir la lógica que hay por detrás de las aplicaciones.</p>
-      <p>Actualmente estoy cursando <strong>Desarrollo de Aplicaciones Web (DAW)</strong> en el <strong>IES Infanta Elena</strong>, con la vista puesta en dar el salto al <strong>Grado en Ingeniería Informática en la UAX</strong>.</p>
+      <p>Actualmente curso <strong>Desarrollo de Aplicaciones Web (DAW)</strong> en el <strong>IES Infanta Elena</strong>, con la vista puesta en dar el salto al <strong>Grado en Ingeniería Informática en la UAX</strong>.</p>
       <hr/>
       <h3>Backend y Bases de Datos</h3>
       <p>
@@ -37,14 +37,14 @@
         <img src="https://img.shields.io/badge/Python-1B263B?style=for-the-badge&logo=python&logoColor=F4C430" alt="Python" />
         <img src="https://img.shields.io/badge/PostgreSQL-1B263B?style=for-the-badge&logo=postgresql&logoColor=F4C430" alt="PostgreSQL" />
       </p>
-      <p>🎯 Próximos objetivos: Profundizar en el ecosistema de <strong>Spring Boot</strong> y desarrollo de APIs REST.</p>
+      <p><strong>Siguiente paso:</strong> Profundizar en el ecosistema de <strong>Spring Boot</strong> y desarrollo de APIs REST.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- Fila 2: Web, Datos y Hobbies (Izquierda) | Terraza de café (Derecha) -->
+<!-- Fila 2: Web, Datos y Entorno (Izquierda) | Terraza de café (Derecha) -->
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
   <tr>
     <td valign="top" width="55%">
@@ -60,18 +60,28 @@
         <img src="https://img.shields.io/badge/VirtualBox-1E3A2F?style=for-the-badge&logo=virtualbox&logoColor=F4C430" alt="VirtualBox" />
       </p>
       <hr/>
-      <h3>Fuera del IDE</h3>
-      <p>Me gusta desconectar saliendo con mi pareja y amigos, pero también tengo mis ratos de estrategia y entretenimiento más personales.</p>
-      <p>Disfruto del deporte, entrenar o echar algún partido de pádel, ponerme un rato a jugar al ajedrez o adentrarme en mis juegos favoritos (desde aventuras en Minecraft y capturas de Pokémon hasta unas partidas en equipo al Valorant).</p>
+      <h3>En el día a día</h3>
+      <p>Entre prácticas de clase, consultas SQL y pruebas en local, voy subiendo aquí mi evolución y los proyectos que voy construyendo durante el curso.</p>
     </td>
     <td valign="top" width="45%">
-      <img src="./cuadro2.jpg" alt="Terraza de café - Pixel Art" width="100%" style="border-radius: 6px;" />
+      <img src="./cuadro2.jpg" alt="Terraza de café - Pixel Art" width="100%" />
     </td>
   </tr>
 </table>
 
 ---
 
+### Actividad y estadísticas
+
 <p align="center">
-  <em>«Siempre disponible para un buen plan, un reto técnico o una partida.»</em>
+  <img src="https://streak-stats.demolab.com?user=Abelsg04&background=111827&border=2D5A4C&stroke=2D5A4C&ring=F4C430&fire=F4C430&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=F4C430&sideLabels=D1D5DB&dates=9CA3AF" alt="Racha de contribuciones de Abelsg04" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abelsg04&show_icons=true&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&icon_color=F4C430&ring_color=F4C430" alt="Estadísticas de Abelsg04" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abelsg04&layout=compact&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB" alt="Lenguajes más usados" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abelsg04&bg_color=111827&color=F4C430&line=F4C430&point=FFFFFF&area=true&area_color=2D5A4C&hide_border=false&border_color=2D5A4C" alt="Gráfica de actividad de Abelsg04" width="100%" />
 </p>
