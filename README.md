@@ -78,8 +78,9 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Abelsg04&show_icons=true&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&icon_color=F4C430&ring_color=F4C430&v=2" alt="Estadísticas de Abelsg04" width="49%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Abelsg04&layout=compact&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&v=2" alt="Lenguajes más usados" width="49%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Abelsg04&show_icons=true&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&icon_color=F4C430&ring_color=F4C430&v=3" alt="Estadísticas de Abelsg04" height="195" />
+  &nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Abelsg04&layout=compact&hide=hack&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&v=3" alt="Lenguajes más usados" height="195" />
 </p>
 
 <p align="center">
