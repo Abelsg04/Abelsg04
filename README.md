@@ -71,17 +71,10 @@
 
 ---
 
-### Actividad y estadísticas
+---
+
+### Actividad
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Abelsg04&background=111827&border=2D5A4C&stroke=2D5A4C&ring=F4C430&fire=F4C430&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=F4C430&sideLabels=D1D5DB&dates=9CA3AF" alt="Racha de contribuciones de Abelsg04" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abelsg04&show_icons=true&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&icon_color=F4C430&ring_color=F4C430" alt="Estadísticas de Abelsg04" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abelsg04&layout=compact&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB" alt="Lenguajes más usados" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abelsg04&bg_color=111827&color=F4C430&line=F4C430&point=FFFFFF&area=true&area_color=2D5A4C&hide_border=false&border_color=2D5A4C" alt="Gráfica de actividad de Abelsg04" width="100%" />
 </p>
