@@ -1,12 +1,11 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Campo de trigo con cipreses - Pixel Art" width="100%" />
+  <img src="./banner.jpg" alt="Campo de trigo con cipreses" width="100%" />
 </p>
 
 <h1 align="center">Abel Segoviano Guadaño</h1>
 
 <p align="center">
-  <strong>Desarrollador Web Junior (Backend & Frontend) · Estudiante de DAW · Técnico en SMR</strong><br/>
-  <em>Construyendo software sólido por dentro y limpio por fuera.</em>
+  <strong>Estudiante de DAW · Desarrollador Backend en formación</strong>
 </p>
 
 <p align="center">
@@ -20,49 +19,56 @@
 
 ---
 
-### Sobre mí
-
-Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** en el **IES Infanta Elena**, con base previa en **Sistemas Microinformáticos y Redes (SMR)**. Mi enfoque principal está en el **desarrollo Backend**, donde disfruto diseñando la lógica de negocio, estructurando bases de datos y entendiendo cómo funciona cada pieza debajo del capó.
-
-* **En qué estoy centrado ahora:** Consolidar mis bases en desarrollo web, administración de sistemas y arquitecturas limpias.
-* **Próximos objetivos:** Profundizar en el ecosistema empresarial con **Spring Boot** y diseño de **APIs REST**, preparando el salto al **Grado en Ingeniería Informática en la UAX**.
-* **Filosofía de trabajo:** Código legible, entornos ordenados y aprendizaje constante.
-
----
-
-### Stack Tecnológico
-
-<table>
+<!-- Fila 1: Noche estrellada (Izquierda) | Sobre mí y Backend (Derecha) -->
+<table border="0" cellpadding="10" cellspacing="0" width="100%">
   <tr>
-    <td valign="top" width="50%">
-      <strong>Backend, Datos y Sistemas</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Java-1B263B?style=for-the-badge&logo=openjdk&logoColor=F4C430" alt="Java" />
-      <img src="https://img.shields.io/badge/PHP-1B263B?style=for-the-badge&logo=php&logoColor=F4C430" alt="PHP" />
-      <img src="https://img.shields.io/badge/Python-1B263B?style=for-the-badge&logo=python&logoColor=F4C430" alt="Python" />
-      <img src="https://img.shields.io/badge/PostgreSQL-1B263B?style=for-the-badge&logo=postgresql&logoColor=F4C430" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Linux-1E3A2F?style=for-the-badge&logo=linux&logoColor=F4C430" alt="Linux" />
-      <img src="https://img.shields.io/badge/Redes%20y%20Sistemas-1E3A2F?style=for-the-badge&logo=cisco&logoColor=F4C430" alt="Redes" />
+    <td valign="top" width="45%">
+      <img src="./cuadro1.jpg" alt="Noche estrellada - Pixel Art" width="100%" style="border-radius: 6px;" />
     </td>
-    <td valign="top" width="50%">
-      <strong>Frontend y Control de Versiones</strong><br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-1B263B?style=for-the-badge&logo=html5&logoColor=F4C430" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1B263B?style=for-the-badge&logo=css3&logoColor=F4C430" alt="CSS3" />
-      <img src="https://img.shields.io/badge/JavaScript-1B263B?style=for-the-badge&logo=javascript&logoColor=F4C430" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Git-1E3A2F?style=for-the-badge&logo=git&logoColor=F4C430" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-1E3A2F?style=for-the-badge&logo=github&logoColor=F4C430" alt="GitHub" />
+    <td valign="top" width="55%">
+      <h3>Sobre mí</h3>
+      <p>Vengo de estudiar Sistemas Microinformáticos y Redes (SMR), pero lo que realmente me gusta es picar código y construir la lógica que hay por detrás de las aplicaciones.</p>
+      <p>Actualmente estoy cursando <strong>Desarrollo de Aplicaciones Web (DAW)</strong> en el <strong>IES Infanta Elena</strong>, con la vista puesta en dar el salto al <strong>Grado en Ingeniería Informática en la UAX</strong>.</p>
+      <hr/>
+      <h3>Backend y Bases de Datos</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Java-1B263B?style=for-the-badge&logo=openjdk&logoColor=F4C430" alt="Java" />
+        <img src="https://img.shields.io/badge/PHP-1B263B?style=for-the-badge&logo=php&logoColor=F4C430" alt="PHP" />
+        <img src="https://img.shields.io/badge/Python-1B263B?style=for-the-badge&logo=python&logoColor=F4C430" alt="Python" />
+        <img src="https://img.shields.io/badge/PostgreSQL-1B263B?style=for-the-badge&logo=postgresql&logoColor=F4C430" alt="PostgreSQL" />
+      </p>
+      <p>🎯 Próximos objetivos: Profundizar en el ecosistema de <strong>Spring Boot</strong> y desarrollo de APIs REST.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-### Fuera del IDE
-
-Cuando cierro el editor, me gusta mantener el mismo equilibrio entre calma, estrategia y buena compañía:
-
-* **Mi gente y mis planes:** Valoro por encima de todo el tiempo con los míos —siempre disponible para una buena charla, salir a comer o aprender sobre **historia y política** junto a la persona que me inspira cada día.
-* **Deporte y estrategia:** Crecí jugando al tenis, hoy mantengo la constancia en el **gimnasio**, echo algún partido de **pádel** con amigos y disfruto de una buena partida de **ajedrez** por pura diversión.
-* **Videojuegos y música:** Fan incondicional de **Pokémon** y **Minecraft**, tardes de **Valorant** en equipo y siempre con música de fondo (especialmente **Milo J**, aunque escucho un poco de todo).
+<!-- Fila 2: Web, Datos y Hobbies (Izquierda) | Terraza de café (Derecha) -->
+<table border="0" cellpadding="10" cellspacing="0" width="100%">
+  <tr>
+    <td valign="top" width="55%">
+      <h3>Web, Datos y Entorno</h3>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-1E3A2F?style=for-the-badge&logo=html5&logoColor=F4C430" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1E3A2F?style=for-the-badge&logo=css3&logoColor=F4C430" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-1E3A2F?style=for-the-badge&logo=javascript&logoColor=F4C430" alt="JavaScript" />
+        <br/>
+        <img src="https://img.shields.io/badge/XML%20%2F%20XSLT-1E3A2F?style=for-the-badge&logo=xml&logoColor=F4C430" alt="XML y XSLT" />
+        <img src="https://img.shields.io/badge/Linux-1E3A2F?style=for-the-badge&logo=linux&logoColor=F4C430" alt="Linux" />
+        <img src="https://img.shields.io/badge/Git-1E3A2F?style=for-the-badge&logo=git&logoColor=F4C430" alt="Git" />
+        <img src="https://img.shields.io/badge/VirtualBox-1E3A2F?style=for-the-badge&logo=virtualbox&logoColor=F4C430" alt="VirtualBox" />
+      </p>
+      <hr/>
+      <h3>Fuera del IDE</h3>
+      <p>Me gusta desconectar saliendo con mi pareja y amigos, pero también tengo mis ratos de estrategia y entretenimiento más personales.</p>
+      <p>Disfruto del deporte, entrenar o echar algún partido de pádel, ponerme un rato a jugar al ajedrez o adentrarme en mis juegos favoritos (desde aventuras en Minecraft y capturas de Pokémon hasta unas partidas en equipo al Valorant).</p>
+    </td>
+    <td valign="top" width="45%">
+      <img src="./cuadro2.jpg" alt="Terraza de café - Pixel Art" width="100%" style="border-radius: 6px;" />
+    </td>
+  </tr>
+</table>
 
 ---
 
