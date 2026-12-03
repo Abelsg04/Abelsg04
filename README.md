@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="./separador-barroco.svg" width="100%" alt="Ornamento barroco" />
+  <img src="./separador-barroco.svg?sanitize=true" width="100%" alt="Ornamento barroco" />
 </p>
 
 <!-- Fila 1: Noche estrellada (Izquierda) | Sobre mí y Backend (Derecha) -->
@@ -47,7 +47,7 @@
 </table>
 
 <p align="center">
-  <img src="./separador-barroco-2.svg" width="100%" alt="Ornamento barroco colgante" />
+  <img src="./separador-barroco-2.svg?sanitize=true" width="100%" alt="Ornamento barroco colgante" />
 </p>
 
 <!-- Fila 2: Web, Datos y Entorno (Izquierda) | Terraza de café (Derecha) -->
@@ -76,7 +76,7 @@
 </table>
 
 <p align="center">
-  <img src="./separador-barroco.svg" width="100%" alt="Ornamento barroco" />
+  <img src="./separador-barroco.svg?sanitize=true" width="100%" alt="Ornamento barroco" />
 </p>
 
 ### Actividad y estadísticas
