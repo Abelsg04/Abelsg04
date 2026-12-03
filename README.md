@@ -84,5 +84,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abelsg04&theme=github_dark&v=2" alt="Gráfica de actividad de Abelsg04" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abelsg04&bg_color=111827&color=F4C430&line=F4C430&point=FFFFFF&area=true&area_color=2D5A4C&hide_border=false&border_color=2D5A4C&custom_title=Actividad%20de%20contribuciones" alt="Gráfica de actividad de Abelsg04" width="100%" />
 </p>
