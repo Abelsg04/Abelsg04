@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="./separador-barroco.svg?sanitize=true" width="100%" alt="Ornamento barroco" />
+  <img src="https://github.com/Abelsg04/Abelsg04/blob/main/separador-barroco.svg?raw=true" width="100%" alt="Ornamento barroco superior" />
 </p>
 
 <!-- Fila 1: Noche estrellada (Izquierda) | Sobre mí y Backend (Derecha) -->
@@ -47,7 +47,7 @@
 </table>
 
 <p align="center">
-  <img src="./separador-barroco-2.svg?sanitize=true" width="100%" alt="Ornamento barroco colgante" />
+  <img src="https://github.com/Abelsg04/Abelsg04/blob/main/separador-barroco-fino.svg?raw=true" width="100%" alt="Separador barroco" />
 </p>
 
 <!-- Fila 2: Web, Datos y Entorno (Izquierda) | Terraza de café (Derecha) -->
@@ -76,7 +76,7 @@
 </table>
 
 <p align="center">
-  <img src="./separador-barroco.svg?sanitize=true" width="100%" alt="Ornamento barroco" />
+  <img src="https://github.com/Abelsg04/Abelsg04/blob/main/separador-barroco-fino.svg?raw=true" width="100%" alt="Separador barroco" />
 </p>
 
 ### Actividad y estadísticas
@@ -88,4 +88,8 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Abelsg04&background=111827&border=2D5A4C&stroke=2D5A4C&ring=F4C430&fire=F4C430&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=F4C430&sideLabels=D1D5DB&dates=9CA3AF&v=4" alt="Racha de contribuciones de Abelsg04" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/Abelsg04/Abelsg04/blob/main/separador-barroco-2.svg?raw=true" width="100%" alt="Ornamento barroco de cierre" />
 </p>
