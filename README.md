@@ -2,7 +2,9 @@
   <img src="./banner.jpg" alt="Campo de trigo con cipreses" width="100%" />
 </p>
 
-<h1 align="center">Abel Segoviano Guadaño</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=34&duration=2000&pause=60000&color=F4C430&center=true&vCenter=true&repeat=false&width=650&height=55&lines=Abel+Segoviano+Guada%C3%B1o" alt="Abel Segoviano Guadaño" />
+</p>
 
 <p align="center">
   <strong>Estudiante de DAW · Desarrollador Backend en formación</strong>
@@ -17,7 +19,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./separador-barroco.svg" width="100%" alt="Ornamento barroco" />
+</p>
 
 <!-- Fila 1: Noche estrellada (Izquierda) | Sobre mí y Backend (Derecha) -->
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
@@ -42,7 +46,9 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./separador-barroco-2.svg" width="100%" alt="Ornamento barroco colgante" />
+</p>
 
 <!-- Fila 2: Web, Datos y Entorno (Izquierda) | Terraza de café (Derecha) -->
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
@@ -69,9 +75,9 @@
   </tr>
 </table>
 
----
-
----
+<p align="center">
+  <img src="./separador-barroco.svg" width="100%" alt="Ornamento barroco" />
+</p>
 
 ### Actividad y estadísticas
 
