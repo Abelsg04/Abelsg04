@@ -2,7 +2,9 @@
   <img src="./banner.jpg" alt="Campo de trigo con cipreses" width="100%" />
 </p>
 
-<h1 align="center">Abel Segoviano Guadaño</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=34&duration=2000&pause=60000&color=F4C430&center=true&vCenter=true&repeat=false&width=650&height=55&lines=Abel+Segoviano+Guada%C3%B1o" alt="Abel Segoviano Guadaño" />
+</p>
 
 <p align="center">
   <strong>Estudiante de DAW · Desarrollador Backend en formación</strong>
@@ -17,7 +19,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./separador-barroco.svg" width="100%" alt="Ornamento barroco" />
+</p>
 
 <!-- Fila 1: Noche estrellada (Izquierda) | Sobre mí y Backend (Derecha) -->
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
@@ -42,7 +46,9 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./separador-barroco-2.svg" width="100%" alt="Ornamento barroco colgante" />
+</p>
 
 <!-- Fila 2: Web, Datos y Entorno (Izquierda) | Terraza de café (Derecha) -->
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
@@ -69,20 +75,17 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./separador-barroco.svg" width="100%" alt="Ornamento barroco" />
+</p>
 
 ### Actividad y estadísticas
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abelsg04&background=111827&border=2D5A4C&stroke=2D5A4C&ring=F4C430&fire=F4C430&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=F4C430&sideLabels=D1D5DB&dates=9CA3AF" alt="Racha de contribuciones de Abelsg04" />
+  <img height="170" src="https://github-readme-stats-extended.vercel.app/api?username=Abelsg04&show_icons=true&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&icon_color=F4C430&ring_color=F4C430&cache_seconds=1800&v=4" alt="Estadísticas de Abelsg04" />
+  <img height="170" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Abelsg04&layout=compact&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&hide=hack&cache_seconds=1800&v=4" alt="Lenguajes más usados" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Abelsg04&show_icons=true&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&icon_color=F4C430&ring_color=F4C430&v=3" alt="Estadísticas de Abelsg04" height="195" />
-  &nbsp;
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Abelsg04&layout=compact&hide=hack&bg_color=111827&border_color=2D5A4C&title_color=F4C430&text_color=E5E7EB&v=3" alt="Lenguajes más usados" height="195" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abelsg04&theme=github_dark&v=2" alt="Gráfica de actividad de Abelsg04" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Abelsg04&background=111827&border=2D5A4C&stroke=2D5A4C&ring=F4C430&fire=F4C430&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=F4C430&sideLabels=D1D5DB&dates=9CA3AF&v=4" alt="Racha de contribuciones de Abelsg04" />
 </p>
