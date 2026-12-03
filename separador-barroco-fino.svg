@@ -1,0 +1,42 @@
+<svg width="1000" height="48" viewBox="0 0 1000 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="115" y1="24" x2="335" y2="24" stroke="#D6D1C4" stroke-width="1.8" />
+  <line x1="665" y1="24" x2="885" y2="24" stroke="#D6D1C4" stroke-width="1.8" />
+  <line x1="150" y1="24" x2="325" y2="24" stroke="#D6D1C4" stroke-width="0.8" />
+  <polygon points="82,24 97,18 112,24 97,30" fill="#D6D1C4" />
+  <polygon points="90,24 97,21 104,24 97,27" fill="#0D1117" />
+  <polygon points="115,24 123,20.5 131,24 123,27.5" fill="#D6D1C4" />
+  <polygon points="918,24 903,18 888,24 903,30" fill="#D6D1C4" />
+  <polygon points="910,24 903,21 896,24 903,27" fill="#0D1117" />
+  <polygon points="885,24 877,20.5 869,24 877,27.5" fill="#D6D1C4" />
+  <polygon points="500,11 513,24 500,37 487,24" fill="#D6D1C4" />
+  <polygon points="500,16 508,24 500,32 492,24" fill="#0D1117" />
+  <circle cx="500" cy="24" r="2.4" fill="#D6D1C4" />
+  <path d="M500 4 C503 8, 505 10, 500 13 C495 10, 497 8, 500 4 Z" fill="#D6D1C4" />
+  <path d="M500 44 C503 40, 505 38, 500 35 C495 38, 497 40, 500 44 Z" fill="#D6D1C4" />
+  <g>
+    <path d="M487 21 C473 9, 451 10, 441 21 C434 29, 443 37, 451 32 C456 29, 454 23, 449 24" stroke="#D6D1C4" stroke-width="2.1" stroke-linecap="round" />
+    <path d="M487 27 C473 39, 451 38, 441 27" stroke="#D6D1C4" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M475 14 C468 7, 456 7, 449 12 C456 13, 463 15, 468 19 Z" fill="#D6D1C4" />
+    <path d="M475 34 C468 41, 456 41, 449 36 C456 35, 463 33, 468 29 Z" fill="#D6D1C4" />
+    <path d="M437 24 C421 11, 396 12, 381 24 C371 32, 380 39, 389 34 C394 31, 392 25, 387 26" stroke="#D6D1C4" stroke-width="2" stroke-linecap="round" />
+    <path d="M416 15 C408 8, 395 8, 387 14 C395 15, 402 17, 408 20 Z" fill="#D6D1C4" />
+    <path d="M412 31 C404 37, 392 37, 385 32 C392 31, 399 29, 404 27 Z" fill="#D6D1C4" />
+    <path d="M377 24 C363 15, 346 16, 335 24 C345 25, 354 26, 362 28 Z" fill="#D6D1C4" />
+    <path d="M362 27 C352 33, 340 32, 331 26 C340 26, 348 25, 355 24 Z" fill="#D6D1C4" />
+    <circle cx="431" cy="12" r="1.7" fill="#D6D1C4" />
+    <circle cx="372" cy="14" r="1.6" fill="#D6D1C4" />
+  </g>
+  <g transform="translate(1000, 0) scale(-1, 1)">
+    <path d="M487 21 C473 9, 451 10, 441 21 C434 29, 443 37, 451 32 C456 29, 454 23, 449 24" stroke="#D6D1C4" stroke-width="2.1" stroke-linecap="round" />
+    <path d="M487 27 C473 39, 451 38, 441 27" stroke="#D6D1C4" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M475 14 C468 7, 456 7, 449 12 C456 13, 463 15, 468 19 Z" fill="#D6D1C4" />
+    <path d="M475 34 C468 41, 456 41, 449 36 C456 35, 463 33, 468 29 Z" fill="#D6D1C4" />
+    <path d="M437 24 C421 11, 396 12, 381 24 C371 32, 380 39, 389 34 C394 31, 392 25, 387 26" stroke="#D6D1C4" stroke-width="2" stroke-linecap="round" />
+    <path d="M416 15 C408 8, 395 8, 387 14 C395 15, 402 17, 408 20 Z" fill="#D6D1C4" />
+    <path d="M412 31 C404 37, 392 37, 385 32 C392 31, 399 29, 404 27 Z" fill="#D6D1C4" />
+    <path d="M377 24 C363 15, 346 16, 335 24 C345 25, 354 26, 362 28 Z" fill="#D6D1C4" />
+    <path d="M362 27 C352 33, 340 32, 331 26 C340 26, 348 25, 355 24 Z" fill="#D6D1C4" />
+    <circle cx="431" cy="12" r="1.7" fill="#D6D1C4" />
+    <circle cx="372" cy="14" r="1.6" fill="#D6D1C4" />
+  </g>
+</svg>
